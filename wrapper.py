@@ -50,6 +50,12 @@ with open('filler_sentences.txt') as file:
         i += 1
         engine.save_to_file(line, 'filler_sentences_audio/filler_sentence_' + str(i) + '.mp3')
 
+with open('nonword_sentences.txt') as file:
+    i = 0
+    for line in file:
+        i += 1
+        engine.save_to_file(line, 'nonword_sentences_audio/nonword_sentence_' + str(i) + '.mp3')
+
 engine.save_to_file('es', 'es.mp3')
 engine.save_to_file('ef', 'ef.mp3')
 
