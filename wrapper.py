@@ -16,12 +16,22 @@ voices = engine.getProperty('voices')       # getting details of current voice
 #engine.setProperty('voice', voices[0].id)  # changing index, changes voices. o for male
 engine.setProperty('voice', voices[1].id)   # changing index, changes voices. 1 for female
 
-engine.say("Hello World!")
-engine.say('My current speaking rate is ' + str(rate))
-engine.runAndWait()
-engine.stop()
+with open('f_sentences.txt') as file:
+    i = 0
+    for line in file:
+        i += 1
+        engine.save_to_file(line, 'f_sentences_audio/f_sentence_' + str(i) + '.mp3')
 
-# Saving Voice to a file
-# On Linux, make sure that 'espeak-ng' is installed
-engine.save_to_file('Hello World', 'test.mp3')
+with open('s_sentences.txt') as file:
+    i = 0
+    for line in file:
+        i += 1
+        engine.save_to_file(line, 's_sentences_audio/s_sentence_' + str(i) + '.mp3')
+
+with open('filler_sentences.txt') as file:
+    i = 0
+    for line in file:
+        i += 1
+        engine.save_to_file(line, 'filler_sentences_audio/filler_sentence_' + str(i) + '.mp3')
+
 engine.runAndWait()
