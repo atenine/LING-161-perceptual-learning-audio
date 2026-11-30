@@ -87,4 +87,16 @@ with open('s_words_f.txt') as file:
         i += 1
         engine.save_to_file(line, 'norris_audio/s_words/s_word_' + str(i) + '_f.mp3')
 
+with open('filler_words.txt') as file:
+    i = 0
+    for line in file:
+        i += 1
+        engine.save_to_file(line, 'norris_audio/filler_words/filler_word_' + str(i) + '.mp3')
+
+with open('nonwords.txt') as file:
+    i = 0
+    for line in file:
+        i += 1
+        engine.save_to_file(line, 'norris_audio/filler_words/nonword_' + str(i) + '.mp3')
+
 engine.runAndWait()
