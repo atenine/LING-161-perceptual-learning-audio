@@ -73,7 +73,7 @@ with open('f_words_s.txt') as file:
     i = 0
     for line in file:
         i += 1
-        engine.save_to_file(line, 'norris_audio/f_words/f_word_' + str(i) + '.mp3')
+        engine.save_to_file(line, 'norris_audio/f_words/f_word_' + str(i) + '_s.mp3')
 
 with open('s_words.txt') as file:
     i = 0
