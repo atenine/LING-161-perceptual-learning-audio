@@ -56,8 +56,8 @@ with open('nonword_sentences.txt') as file:
         i += 1
         engine.save_to_file(line, 'experiment_audio/nonword_sentences_audio/nonword_sentence_' + str(i) + '.mp3')
 
-engine.save_to_file('es', 'es.mp3')
-engine.save_to_file('ef', 'ef.mp3')
+engine.save_to_file('s', 'es.mp3')
+engine.save_to_file('f', 'ef.mp3')
 
 # ---------------------------------------------
 # generate the original audio (words)
